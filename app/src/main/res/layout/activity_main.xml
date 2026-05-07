@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:gravity="center"
+    android:background="#FFC107"> <!-- Sarı Yemek Sepeti Rengi -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AÇLIK KRİZİNE SON!"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#B71C1C"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/etKullaniciAdi"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Adınız veya Kullanıcı Adınız"
+        android:background="@android:color/white"
+        android:padding="15dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvSonSiparis"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Henüz siparişiniz yok."
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnGiris"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="SİPARİŞE BAŞLA"
+        android:textSize="18sp"
+        android:backgroundTint="#D32F2F"/>
+</LinearLayout>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D32F2F"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvHosgeldin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:text="Hoş Geldin!" />
+
+        <Button
+            android:id="@+id/btnCikisYap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ÇIKIŞ"
+            android:textSize="12sp"
+            android:backgroundTint="#B71C1C" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvYemekler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/white"
+        android:elevation="8dp"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvSepetTutar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Toplam: 0.0 TL"
+            android:textSize="22sp"
+            android:textColor="#388E3C"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="10dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSepetiTemizle"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:text="TEMİZLE"
+                android:layout_marginEnd="5dp"
+                android:backgroundTint="#9E9E9E"/>
+
+            <Button
+                android:id="@+id/btnSiparisVer"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="2"
+                android:text="SİPARİŞİ TAMAMLA"
+                android:layout_marginStart="5dp"
+                android:backgroundTint="#FF9800"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
